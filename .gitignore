@@ -1,0 +1,7 @@
+models/
+__pycache__/
+*.pyc
+screenshot_*.png
+.claude/
+archive.zip
+AnalFace/
